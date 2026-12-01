@@ -1,0 +1,382 @@
+[
+{
+"name": "medieval_00",
+"node": "Anvil",
+"size": [
+1.576,
+0.891,
+0.574
+],
+"faces": 314
+},
+{
+"name": "medieval_01",
+"node": "Bag_01",
+"size": [
+0.63,
+0.812,
+0.537
+],
+"faces": 358
+},
+{
+"name": "medieval_02",
+"node": "Bag_02",
+"size": [
+0.603,
+0.598,
+0.453
+],
+"faces": 360
+},
+{
+"name": "medieval_03",
+"node": "Bag_03",
+"size": [
+0.904,
+0.403,
+0.428
+],
+"faces": 406
+},
+{
+"name": "medieval_04",
+"node": "Barrel",
+"size": [
+1.23,
+1.24,
+1.23
+],
+"faces": 758
+},
+{
+"name": "medieval_05",
+"node": "Bonfire",
+"size": [
+1.586,
+0.798,
+1.491
+],
+"faces": 1054
+},
+{
+"name": "medieval_06",
+"node": "Box",
+"size": [
+0.659,
+0.659,
+0.659
+],
+"faces": 392
+},
+{
+"name": "medieval_07",
+"node": "Box_01",
+"size": [
+0.6,
+0.701,
+0.584
+],
+"faces": 860
+},
+{
+"name": "medieval_08",
+"node": "Box_02",
+"size": [
+0.6,
+0.729,
+0.576
+],
+"faces": 860
+},
+{
+"name": "medieval_09",
+"node": "Bucket_of_water",
+"size": [
+0.569,
+0.612,
+0.575
+],
+"faces": 164
+},
+{
+"name": "medieval_10",
+"node": "Bush",
+"size": [
+0.647,
+0.528,
+0.68
+],
+"faces": 75
+},
+{
+"name": "medieval_11",
+"node": "Cart",
+"size": [
+1.986,
+0.811,
+2.108
+],
+"faces": 1218
+},
+{
+"name": "medieval_12",
+"node": "Empty_bucket",
+"size": [
+0.569,
+0.612,
+0.575
+],
+"faces": 164
+},
+{
+"name": "medieval_13",
+"node": "Fence",
+"size": [
+2.857,
+0.67,
+0.307
+],
+"faces": 860
+},
+{
+"name": "medieval_14",
+"node": "Firewood_01",
+"size": [
+0.845,
+0.398,
+0.441
+],
+"faces": 152
+},
+{
+"name": "medieval_15",
+"node": "Firewood_02",
+"size": [
+1.089,
+0.396,
+0.485
+],
+"faces": 218
+},
+{
+"name": "medieval_16",
+"node": "Firewood_03",
+"size": [
+0.534,
+0.808,
+0.529
+],
+"faces": 190
+},
+{
+"name": "medieval_17",
+"node": "Firewood_04",
+"size": [
+1.801,
+1.212,
+1.846
+],
+"faces": 1082
+},
+{
+"name": "medieval_18",
+"node": "Flover_01",
+"size": [
+0.217,
+0.027,
+0.194
+],
+"faces": 616
+},
+{
+"name": "medieval_19",
+"node": "Flover_02",
+"size": [
+0.163,
+0.02,
+0.146
+],
+"faces": 616
+},
+{
+"name": "medieval_20",
+"node": "Flover_03",
+"size": [
+0.125,
+0.015,
+0.112
+],
+"faces": 616
+},
+{
+"name": "medieval_21",
+"node": "Forceps_01",
+"size": [
+0.971,
+0.327,
+1.14
+],
+"faces": 552
+},
+{
+"name": "medieval_22",
+"node": "Gold_bar",
+"size": [
+0.762,
+0.404,
+0.806
+],
+"faces": 88
+},
+{
+"name": "medieval_23",
+"node": "Grass",
+"size": [
+0.531,
+0.172,
+0.494
+],
+"faces": 416
+},
+{
+"name": "medieval_24",
+"node": "Hammer",
+"size": [
+1.036,
+0.2,
+1.151
+],
+"faces": 242
+},
+{
+"name": "medieval_25",
+"node": "Haystack_01",
+"size": [
+0.822,
+0.68,
+0.786
+],
+"faces": 1008
+},
+{
+"name": "medieval_26",
+"node": "Haystack_02",
+"size": [
+1.7,
+0.82,
+0.989
+],
+"faces": 2426
+},
+{
+"name": "medieval_27",
+"node": "Haystack_03",
+"size": [
+0.839,
+1.0,
+0.839
+],
+"faces": 432
+},
+{
+"name": "medieval_28",
+"node": "Iron_ingot",
+"size": [
+0.762,
+0.404,
+0.806
+],
+"faces": 88
+},
+{
+"name": "medieval_29",
+"node": "Ladder",
+"size": [
+0.797,
+2.341,
+0.169
+],
+"faces": 216
+},
+{
+"name": "medieval_30",
+"node": "Log",
+"size": [
+1.405,
+1.151,
+1.035
+],
+"faces": 648
+},
+{
+"name": "medieval_31",
+"node": "Stone_road",
+"size": [
+1.799,
+0.096,
+3.521
+],
+"faces": 2160
+},
+{
+"name": "medieval_32",
+"node": "Streetlight",
+"size": [
+0.38,
+2.0,
+1.09
+],
+"faces": 546
+},
+{
+"name": "medieval_33",
+"node": "Tree_01",
+"size": [
+2.706,
+3.307,
+2.013
+],
+"faces": 1708
+},
+{
+"name": "medieval_34",
+"node": "Tree_02",
+"size": [
+2.257,
+3.014,
+1.999
+],
+"faces": 1587
+},
+{
+"name": "medieval_35",
+"node": "Tree_03",
+"size": [
+1.941,
+4.244,
+1.868
+],
+"faces": 328
+},
+{
+"name": "medieval_36",
+"node": "Tree_03.1",
+"size": [
+2.117,
+3.275,
+2.04
+],
+"faces": 328
+},
+{
+"name": "medieval_37",
+"node": "Tree_03.2",
+"size": [
+1.753,
+2.243,
+1.711
+],
+"faces": 328
+}
+]

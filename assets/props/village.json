@@ -1,0 +1,262 @@
+[
+{
+"name": "village_00",
+"node": "3 Barrels_4",
+"size": [
+1.05,
+1.221,
+1.027
+],
+"faces": 5574
+},
+{
+"name": "village_01",
+"node": "Berrel 1_1",
+"size": [
+0.575,
+0.695,
+0.519
+],
+"faces": 1388
+},
+{
+"name": "village_02",
+"node": "Berrel 2_2",
+"size": [
+0.575,
+0.695,
+0.519
+],
+"faces": 1388
+},
+{
+"name": "village_03",
+"node": "Berrel 3_3",
+"size": [
+0.575,
+0.699,
+0.519
+],
+"faces": 1084
+},
+{
+"name": "village_04",
+"node": "Bricks 1_5",
+"size": [
+3.833,
+3.37,
+3.335
+],
+"faces": 2332
+},
+{
+"name": "village_05",
+"node": "Bricks_9",
+"size": [
+1.329,
+0.754,
+1.325
+],
+"faces": 3996
+},
+{
+"name": "village_06",
+"node": "Cart_0",
+"size": [
+2.737,
+1.149,
+1.805
+],
+"faces": 36709
+},
+{
+"name": "village_07",
+"node": "Door_7",
+"size": [
+0.205,
+1.345,
+0.96
+],
+"faces": 1376
+},
+{
+"name": "village_08",
+"node": "Fence_16",
+"size": [
+0.166,
+0.848,
+1.51
+],
+"faces": 270
+},
+{
+"name": "village_09",
+"node": "Grass 1_13",
+"size": [
+0.399,
+0.384,
+0.37
+],
+"faces": 190
+},
+{
+"name": "village_10",
+"node": "Grass 2_15",
+"size": [
+0.325,
+0.378,
+0.39
+],
+"faces": 190
+},
+{
+"name": "village_11",
+"node": "Grass 3_14",
+"size": [
+0.325,
+0.378,
+0.39
+],
+"faces": 190
+},
+{
+"name": "village_12",
+"node": "Other_25",
+"size": [
+0.297,
+1.149,
+2.102
+],
+"faces": 714
+},
+{
+"name": "village_13",
+"node": "Path_12",
+"size": [
+4.168,
+0.063,
+2.261
+],
+"faces": 22464
+},
+{
+"name": "village_14",
+"node": "Rock 1_17",
+"size": [
+0.388,
+0.251,
+0.529
+],
+"faces": 1118
+},
+{
+"name": "village_15",
+"node": "Rock 2_18",
+"size": [
+0.396,
+0.253,
+0.387
+],
+"faces": 744
+},
+{
+"name": "village_16",
+"node": "Rock 3_19",
+"size": [
+0.616,
+0.211,
+0.484
+],
+"faces": 2304
+},
+{
+"name": "village_17",
+"node": "Roof 1_8",
+"size": [
+4.231,
+3.153,
+4.332
+],
+"faces": 8848
+},
+{
+"name": "village_18",
+"node": "Roof_10",
+"size": [
+1.711,
+0.552,
+1.628
+],
+"faces": 5696
+},
+{
+"name": "village_19",
+"node": "Structure 1_6",
+"size": [
+4.492,
+4.672,
+3.966
+],
+"faces": 2180
+},
+{
+"name": "village_20",
+"node": "Structure_11",
+"size": [
+1.57,
+2.085,
+1.912
+],
+"faces": 502
+},
+{
+"name": "village_21",
+"node": "Tree 1_20",
+"size": [
+1.355,
+3.592,
+1.237
+],
+"faces": 5124
+},
+{
+"name": "village_22",
+"node": "Tree 2_21",
+"size": [
+2.609,
+3.276,
+2.279
+],
+"faces": 760
+},
+{
+"name": "village_23",
+"node": "Tree 3_22",
+"size": [
+2.658,
+4.488,
+6.06
+],
+"faces": 21214
+},
+{
+"name": "village_24",
+"node": "Walls_23",
+"size": [
+3.776,
+4.506,
+3.499
+],
+"faces": 104
+},
+{
+"name": "village_25",
+"node": "Windows_24",
+"size": [
+3.868,
+2.365,
+1.516
+],
+"faces": 1284
+}
+]

@@ -1,0 +1,702 @@
+[
+{
+"name": "nature_00",
+"node": "Bridge",
+"size": [
+0.368,
+0.045,
+0.368
+],
+"faces": 384
+},
+{
+"name": "nature_01",
+"node": "Bush_01",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_02",
+"node": "Bush_01.1",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_03",
+"node": "Bush_01.1_snow",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_04",
+"node": "Bush_01.2",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_05",
+"node": "Bush_01.3",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_06",
+"node": "Bush_01_snow",
+"size": [
+0.526,
+0.654,
+0.553
+],
+"faces": 118
+},
+{
+"name": "nature_07",
+"node": "Bush_02",
+"size": [
+1.229,
+0.46,
+0.634
+],
+"faces": 320
+},
+{
+"name": "nature_08",
+"node": "Bush_02.1",
+"size": [
+0.977,
+0.365,
+0.504
+],
+"faces": 320
+},
+{
+"name": "nature_09",
+"node": "Bush_02.2",
+"size": [
+1.229,
+0.46,
+0.634
+],
+"faces": 320
+},
+{
+"name": "nature_10",
+"node": "Bush_02.3",
+"size": [
+0.977,
+0.365,
+0.504
+],
+"faces": 320
+},
+{
+"name": "nature_11",
+"node": "Flover_01",
+"size": [
+0.123,
+0.232,
+0.078
+],
+"faces": 792
+},
+{
+"name": "nature_12",
+"node": "Flover_01.01",
+"size": [
+0.075,
+0.142,
+0.048
+],
+"faces": 792
+},
+{
+"name": "nature_13",
+"node": "Flover_01.02",
+"size": [
+0.075,
+0.142,
+0.048
+],
+"faces": 792
+},
+{
+"name": "nature_14",
+"node": "Flover_01.03",
+"size": [
+0.075,
+0.142,
+0.048
+],
+"faces": 792
+},
+{
+"name": "nature_15",
+"node": "Flover_01.04",
+"size": [
+0.075,
+0.142,
+0.048
+],
+"faces": 792
+},
+{
+"name": "nature_16",
+"node": "Flover_01.2",
+"size": [
+0.123,
+0.232,
+0.078
+],
+"faces": 792
+},
+{
+"name": "nature_17",
+"node": "Flover_01.3",
+"size": [
+0.123,
+0.232,
+0.078
+],
+"faces": 792
+},
+{
+"name": "nature_18",
+"node": "Flover_01.4",
+"size": [
+0.123,
+0.232,
+0.078
+],
+"faces": 792
+},
+{
+"name": "nature_19",
+"node": "Flover_02",
+"size": [
+0.194,
+0.162,
+0.109
+],
+"faces": 704
+},
+{
+"name": "nature_20",
+"node": "Flover_02.01",
+"size": [
+0.194,
+0.162,
+0.109
+],
+"faces": 704
+},
+{
+"name": "nature_21",
+"node": "Flover_02.02",
+"size": [
+0.194,
+0.162,
+0.109
+],
+"faces": 704
+},
+{
+"name": "nature_22",
+"node": "Flover_02.03",
+"size": [
+0.194,
+0.162,
+0.109
+],
+"faces": 704
+},
+{
+"name": "nature_23",
+"node": "Flover_03",
+"size": [
+0.134,
+0.151,
+0.083
+],
+"faces": 524
+},
+{
+"name": "nature_24",
+"node": "Flover_03.01",
+"size": [
+0.141,
+0.151,
+0.12
+],
+"faces": 992
+},
+{
+"name": "nature_25",
+"node": "Flover_03.02",
+"size": [
+0.141,
+0.151,
+0.12
+],
+"faces": 992
+},
+{
+"name": "nature_26",
+"node": "Flover_03.03",
+"size": [
+0.141,
+0.151,
+0.12
+],
+"faces": 992
+},
+{
+"name": "nature_27",
+"node": "Flover_03.2",
+"size": [
+0.134,
+0.151,
+0.083
+],
+"faces": 524
+},
+{
+"name": "nature_28",
+"node": "Flover_03.3",
+"size": [
+0.134,
+0.151,
+0.083
+],
+"faces": 524
+},
+{
+"name": "nature_29",
+"node": "Grass_01",
+"size": [
+0.283,
+0.181,
+0.244
+],
+"faces": 588
+},
+{
+"name": "nature_30",
+"node": "Grass_01.1",
+"size": [
+0.283,
+0.181,
+0.244
+],
+"faces": 588
+},
+{
+"name": "nature_31",
+"node": "Grass_02",
+"size": [
+0.241,
+0.077,
+0.237
+],
+"faces": 672
+},
+{
+"name": "nature_32",
+"node": "Grass_02.2",
+"size": [
+0.241,
+0.077,
+0.237
+],
+"faces": 672
+},
+{
+"name": "nature_33",
+"node": "Mushroom_01",
+"size": [
+0.253,
+0.258,
+0.253
+],
+"faces": 214
+},
+{
+"name": "nature_34",
+"node": "Mushroom_01.1",
+"size": [
+0.394,
+0.26,
+0.253
+],
+"faces": 428
+},
+{
+"name": "nature_35",
+"node": "Mushroom_02",
+"size": [
+0.141,
+0.151,
+0.131
+],
+"faces": 326
+},
+{
+"name": "nature_36",
+"node": "Mushroom_02.1",
+"size": [
+0.171,
+0.154,
+0.131
+],
+"faces": 652
+},
+{
+"name": "nature_37",
+"node": "Mushroom_02.2",
+"size": [
+0.181,
+0.155,
+0.132
+],
+"faces": 978
+},
+{
+"name": "nature_38",
+"node": "Mushroom_03",
+"size": [
+0.111,
+0.146,
+0.11
+],
+"faces": 562
+},
+{
+"name": "nature_39",
+"node": "Mushroom_03_1",
+"size": [
+0.135,
+0.147,
+0.11
+],
+"faces": 1124
+},
+{
+"name": "nature_40",
+"node": "Mushroom_03_1.001",
+"size": [
+0.146,
+0.147,
+0.11
+],
+"faces": 1686
+},
+{
+"name": "nature_41",
+"node": "Priming_01",
+"size": [
+0.368,
+0.368,
+0.368
+],
+"faces": 36
+},
+{
+"name": "nature_42",
+"node": "Priming_02",
+"size": [
+0.368,
+0.368,
+0.368
+],
+"faces": 36
+},
+{
+"name": "nature_43",
+"node": "Priming_03",
+"size": [
+0.368,
+0.368,
+0.368
+],
+"faces": 36
+},
+{
+"name": "nature_44",
+"node": "Stone_01",
+"size": [
+1.229,
+0.46,
+0.634
+],
+"faces": 320
+},
+{
+"name": "nature_45",
+"node": "Stone_02",
+"size": [
+0.977,
+0.365,
+0.504
+],
+"faces": 320
+},
+{
+"name": "nature_46",
+"node": "Stone_03",
+"size": [
+1.229,
+0.46,
+0.634
+],
+"faces": 320
+},
+{
+"name": "nature_47",
+"node": "Stone_04",
+"size": [
+0.977,
+0.365,
+0.504
+],
+"faces": 320
+},
+{
+"name": "nature_48",
+"node": "Tree_01",
+"size": [
+0.469,
+1.222,
+0.462
+],
+"faces": 604
+},
+{
+"name": "nature_49",
+"node": "Tree_01.1",
+"size": [
+0.469,
+1.222,
+0.462
+],
+"faces": 604
+},
+{
+"name": "nature_50",
+"node": "Tree_01_snow",
+"size": [
+0.469,
+1.222,
+0.462
+],
+"faces": 604
+},
+{
+"name": "nature_51",
+"node": "Tree_02",
+"size": [
+0.633,
+1.023,
+0.624
+],
+"faces": 604
+},
+{
+"name": "nature_52",
+"node": "Tree_02.1",
+"size": [
+0.633,
+1.023,
+0.624
+],
+"faces": 604
+},
+{
+"name": "nature_53",
+"node": "Tree_02_snow",
+"size": [
+0.633,
+1.023,
+0.624
+],
+"faces": 604
+},
+{
+"name": "nature_54",
+"node": "Tree_03",
+"size": [
+0.571,
+0.775,
+0.562
+],
+"faces": 604
+},
+{
+"name": "nature_55",
+"node": "Tree_03.1",
+"size": [
+0.571,
+0.775,
+0.562
+],
+"faces": 604
+},
+{
+"name": "nature_56",
+"node": "Tree_03_snow",
+"size": [
+0.571,
+0.775,
+0.562
+],
+"faces": 604
+},
+{
+"name": "nature_57",
+"node": "Tree_04",
+"size": [
+0.91,
+1.403,
+0.66
+],
+"faces": 1456
+},
+{
+"name": "nature_58",
+"node": "Tree_04.1",
+"size": [
+0.91,
+1.403,
+0.66
+],
+"faces": 1462
+},
+{
+"name": "nature_59",
+"node": "Tree_04.1_snow",
+"size": [
+0.91,
+1.403,
+0.66
+],
+"faces": 1456
+},
+{
+"name": "nature_60",
+"node": "Tree_04.2",
+"size": [
+0.91,
+1.403,
+0.66
+],
+"faces": 1456
+},
+{
+"name": "nature_61",
+"node": "Tree_04.3",
+"size": [
+0.61,
+1.224,
+0.422
+],
+"faces": 1062
+},
+{
+"name": "nature_62",
+"node": "Tree_04.4",
+"size": [
+0.61,
+1.224,
+0.422
+],
+"faces": 1062
+},
+{
+"name": "nature_63",
+"node": "Tree_04_snow",
+"size": [
+0.91,
+1.403,
+0.66
+],
+"faces": 1462
+},
+{
+"name": "nature_64",
+"node": "Tree_05",
+"size": [
+0.434,
+1.321,
+0.497
+],
+"faces": 150
+},
+{
+"name": "nature_65",
+"node": "Tree_05.1",
+"size": [
+0.434,
+1.321,
+0.497
+],
+"faces": 150
+},
+{
+"name": "nature_66",
+"node": "Tree_05.1_snow",
+"size": [
+0.434,
+1.321,
+0.497
+],
+"faces": 150
+},
+{
+"name": "nature_67",
+"node": "Tree_05.2",
+"size": [
+0.434,
+1.321,
+0.497
+],
+"faces": 150
+},
+{
+"name": "nature_68",
+"node": "Tree_05.3",
+"size": [
+0.473,
+1.321,
+0.521
+],
+"faces": 790
+},
+{
+"name": "nature_69",
+"node": "Tree_05_snow",
+"size": [
+0.434,
+1.321,
+0.497
+],
+"faces": 150
+}
+]
